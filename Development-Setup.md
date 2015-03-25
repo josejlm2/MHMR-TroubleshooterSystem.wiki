@@ -1,5 +1,3 @@
-# Development Setup
-
 This are the basics steps needed to get up to speed with development. 
 
 ### Requirements
