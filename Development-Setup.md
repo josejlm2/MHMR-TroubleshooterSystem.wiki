@@ -10,7 +10,7 @@ This are the basics steps needed to get up to speed with development.
 
 
 ### Setup Environment in Ubuntu 14.04LTS
-1. [Install Gitjlm#l](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)   
+1. [Install Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)   
 `sudo apt-get install git-core`
 
 2. [Install Git Flow](http://danielkummer.github.io/git-flow-cheatsheet/)   
