@@ -10,13 +10,13 @@ This are the basics steps needed to get up to speed with development.
 
 
 ### Setup Environment in Ubuntu 14.04LTS
-Install Git   
+1. [Install Gitjlm#l](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)   
 `sudo apt-get install git-core`
 
-[Install Git Flow](http://danielkummer.github.io/git-flow-cheatsheet/)   
+2. [Install Git Flow](http://danielkummer.github.io/git-flow-cheatsheet/)   
 ` apt-get install git-flow `
 
-[Install Ruby on Rails using RVM](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)    
+3. [Install Ruby on Rails using RVM](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)    
 `sudo apt-get update`   
 `sudo apt-get install curl`   
 `\curl -L https://get.rvm.io | bash -s stable`    
