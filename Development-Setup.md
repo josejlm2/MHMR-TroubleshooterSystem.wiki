@@ -14,11 +14,12 @@ This are the basics steps needed to get up to speed with development.
 `sudo apt-get install git-core`
 
 2. [Install Git Flow](http://danielkummer.github.io/git-flow-cheatsheet/)   
-` apt-get install git-flow `
+`sudo apt-get install git-flow `
 
 3. [Install Ruby on Rails using RVM](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)    
 `sudo apt-get update`   
-`sudo apt-get install curl`   
+`sudo apt-get install curl`    
+`command curl -sSL https://rvm.io/mpapis.asc | gpg --import`   
 `\curl -L https://get.rvm.io | bash -s stable`    
 Close and open a new terminal   
 `source ~/.rvm/scripts/rvm`   
