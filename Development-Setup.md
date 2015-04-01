@@ -29,7 +29,11 @@ Close and open a new terminal
 `rvm rubygems current`    
 `gem install rails`    
 
-  
+4. [Clone the repository in desire location](https://help.github.com/articles/generating-ssh-keys/#platform-linux)    
+`git clone https://github.com/josejlm2/MHMR-TroubleshooterSystem.git`
+
+5. Inside the repository, set up the project
+`bundle install`  
 
    
 
