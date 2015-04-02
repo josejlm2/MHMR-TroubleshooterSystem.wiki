@@ -1,10 +1,10 @@
-This are the basics steps needed to get up to speed with development. 
+These are the basic steps needed to get up to speed with development. 
 
 ### Requirements
 [Ruby 2.1.5](https://www.ruby-lang.org/en/documentation/installation/) (Stable across most platforms and gems)   
 [SourceTree](http://www.sourcetreeapp.com/) (Version Control for Mac or Windows)   
 [GitFlow](https://github.com/nvie/gitflow/wiki/Installation) (Version Control for Linux or Ubuntu)   
-[Postgre SQL](http://www.enterprisedb.com/products-services-training/pgdownload#windows) (Heroku doesn't support sqlit3) 
+[Postgre SQL](https://devcenter.heroku.com/articles/heroku-postgresql#local-setup) (Heroku doesn't support sqlit3) 
 
 ### Setup Environment in Windows
 1. [RailsInstaller](http://railsinstaller.org/en)
