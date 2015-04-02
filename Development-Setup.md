@@ -4,6 +4,7 @@ This are the basics steps needed to get up to speed with development.
 [Ruby 2.1.5](https://www.ruby-lang.org/en/documentation/installation/) (Stable across most platforms and gems)   
 [SourceTree](http://www.sourcetreeapp.com/) (Version Control for Mac or Windows)   
 [GitFlow](https://github.com/nvie/gitflow/wiki/Installation) (Version Control for Linux or Ubuntu)   
+[Postgre SQL](http://www.enterprisedb.com/products-services-training/pgdownload#windows) (Heroku doesn't support sqlit3) 
 
 ### Setup Environment in Windows
 1. [RailsInstaller](http://railsinstaller.org/en)
@@ -32,7 +33,7 @@ Close and open a new terminal
 4. [Clone the repository in desire location](https://help.github.com/articles/generating-ssh-keys/#platform-linux)    
 `git clone https://github.com/josejlm2/MHMR-TroubleshooterSystem.git`
 
-5. Inside the repository, set up the project
+5. Inside the repository, set up the project    
 `bundle install`  
 
    
