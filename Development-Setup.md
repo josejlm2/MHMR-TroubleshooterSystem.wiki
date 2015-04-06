@@ -30,10 +30,19 @@ Close and open a new terminal
 `rvm rubygems current`    
 `gem install rails`    
 
-4. [Clone the repository in desire location](https://help.github.com/articles/generating-ssh-keys/#platform-linux)    
+4. [Set up PostgreSQL](https://gorails.com/setup/ubuntu/14.10)     
+```no-highlight   
+sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ precise-pgdg main' > /etc/apt/sources.list.d/pgdg.list"   
+`wget --quiet -O - http://apt.postgresql.org/pub/repos/apt/ACCC4CF8.asc | sudo apt-key add -`   
+`sudo apt-get update`     
+`sudo apt-get install postgresql-common`    
+`sudo apt-get install postgresql-9.3 libpq-dev`   
+```
+
+5.[Clone the repository in desire location](https://help.github.com/articles/generating-ssh-keys/#platform-linux)    
 `git clone https://github.com/josejlm2/MHMR-TroubleshooterSystem.git`
 
-5. Inside the repository, set up the project    
+6.Inside the repository, set up the project    
 `bundle install`  
 
    
