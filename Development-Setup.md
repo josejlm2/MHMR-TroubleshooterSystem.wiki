@@ -52,7 +52,11 @@ create database my_database_development;
 `git clone https://github.com/josejlm2/MHMR-TroubleshooterSystem.git`
 
 6.Inside the repository, set up the project    
-`bundle install`  
+```
+bundle install
+rake db:migrate
+rails server
+```  
 
    
 
