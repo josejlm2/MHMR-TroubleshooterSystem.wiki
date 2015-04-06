@@ -38,6 +38,14 @@ sudo apt-get update
 sudo apt-get install postgresql-common
 sudo apt-get install postgresql-9.3 libpq-dev  
 ```
+The postgres installation doesn't setup a user for you, so you'll need to follow these steps to create a user with permission to create databases. Feel free to replace chris with your username.
+```
+sudo -u postgres createuser chris -s
+
+# If you would like to set a password for the user, you can do the following
+sudo -u postgres psql
+postgres=# \password chris
+```
 
 5.[Clone the repository in desire location](https://help.github.com/articles/generating-ssh-keys/#platform-linux)    
 `git clone https://github.com/josejlm2/MHMR-TroubleshooterSystem.git`
