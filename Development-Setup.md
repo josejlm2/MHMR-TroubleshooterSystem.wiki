@@ -45,6 +45,7 @@ sudo -u postgres psql
 create user chris;
 alter user chris superuser;
 create database my_database_development;
+/q
 ```
 
 5.[Clone the repository in desire location](https://help.github.com/articles/generating-ssh-keys/#platform-linux)    
