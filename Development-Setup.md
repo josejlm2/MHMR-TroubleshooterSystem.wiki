@@ -19,6 +19,7 @@ These are the basic steps needed to get up to speed with development.
 
 3. [Install Ruby on Rails using RVM](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)    
 `sudo apt-get update`   
+`sudo apt-get nodejs`
 `sudo apt-get install curl`    
 `command curl -sSL https://rvm.io/mpapis.asc | gpg --import`   
 `\curl -L https://get.rvm.io | bash -s stable`    
