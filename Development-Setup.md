@@ -58,6 +58,16 @@ rake db:migrate
 rails server
 ```  
 
-   
+7.Download Master
+```
+git checkout master
+git checkout develop
+git flow init -d
+```
+
+8.[Create a new feature branch](https://github.com/nvie/gitflow/wiki/Command-Line-Arguments)
+```
+git flow feature start[-F]<name>[<base>]
+```   
 
 
