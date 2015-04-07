@@ -18,21 +18,27 @@ These are the basic steps needed to get up to speed with development.
 2. [Install Git Flow](http://danielkummer.github.io/git-flow-cheatsheet/)   
 `sudo apt-get install git-flow `
 
-3. [Install Ruby on Rails using RVM](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)    
-`sudo apt-get update`   
-`sudo apt-get nodejs`    
-`sudo apt-get install curl`    
-`command curl -sSL https://rvm.io/mpapis.asc | gpg --import`   
-`\curl -L https://get.rvm.io | bash -s stable`    
+3. [Install Ruby on Rails using RVM](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)  
+```  
+sudo apt-get update     
+sudo apt-get install curl
+command curl -sSL https://rvm.io/mpapis.asc | gpg --import
+\curl -L https://get.rvm.io | bash -s stable    
+```
 Close and open a new terminal   
-`source ~/.rvm/scripts/rvm`   
-`rvm requirements`      
-`rvm install 2.1.5`  
-`rvm use ruby 2.1.5`   
-`rvm rubygems current`    
-`gem install rails`    
+```
+source ~/.rvm/scripts/rvm   
+rvm requirements     
+rvm install 2.1.5 
+rvm use ruby 2.1.5   
+rvm rubygems current    
+gem install rails   
 gem install cucumber
 gem install rspec
+sudo apt-get install -y nodejs
+```
+
+
 4. [Set up PostgreSQL](https://gorails.com/setup/ubuntu/14.10)     
 ```no-highlight   
 sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ precise-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
