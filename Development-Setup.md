@@ -57,8 +57,10 @@ create database my_database_development;
 ```
 
 5.[Clone the repository in desire location](https://help.github.com/articles/generating-ssh-keys/#platform-linux)    
-`git clone https://github.com/josejlm2/MHMR-TroubleshooterSystem.git`
-
+`git clone https://github.com/josejlm2/MHMR-TroubleshooterSystem.git`    
+or    
+`git@github.com:josejlm2/MHMR-TroubleshooterSystem.git`  
+  
 6.Inside the repository, set up the project    
 ```
 bundle install
