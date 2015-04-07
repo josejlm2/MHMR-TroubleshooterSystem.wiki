@@ -5,7 +5,8 @@ These are the basic steps needed to get up to speed with development.
 [SourceTree](http://www.sourcetreeapp.com/) (Version Control for Mac or Windows)   
 [GitFlow](https://github.com/nvie/gitflow/wiki/Installation) (Version Control for Linux or Ubuntu)   
 [Postgre SQL](https://devcenter.heroku.com/articles/heroku-postgresql#local-setup) (Heroku doesn't support sqlit3) 
-
+[cucumber] (https://github.com/cucumber/cucumber-rails) (cucumber testing)
+[rspec] (https://github.com/rspec/rspec-rails) (rspec testing)
 ### Setup Environment in Windows
 1. [RailsInstaller](http://railsinstaller.org/en)
 
@@ -30,7 +31,8 @@ Close and open a new terminal
 `rvm use ruby 2.1.5`   
 `rvm rubygems current`    
 `gem install rails`    
-
+gem install cucumber
+gem install rspec
 4. [Set up PostgreSQL](https://gorails.com/setup/ubuntu/14.10)     
 ```no-highlight   
 sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ precise-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
