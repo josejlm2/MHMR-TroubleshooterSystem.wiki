@@ -2,5 +2,9 @@
 
 when working with rspec 
 make sure to 
-rake db:test:load        (setups db)
-bundle exec rspec        (runs rspec tests)
+
+    rake db:test:load        
+    bundle exec rspec        
+
+rake db:test:load, setups db
+next commands runs rspec tests
