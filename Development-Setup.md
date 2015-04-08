@@ -35,7 +35,7 @@ rvm use ruby 2.1.5
 rvm rubygems current    
 gem install rails   
 gem install cucumber
-gem install rspec
+gem install rspec-rails
 sudo apt-get install -y nodejs
 ```
 
@@ -80,5 +80,4 @@ git flow init -d
 ```
 git flow feature start[-F]<name>[<base>]
 ```   
-
 
