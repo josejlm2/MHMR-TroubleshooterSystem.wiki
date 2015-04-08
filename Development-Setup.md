@@ -7,7 +7,7 @@ These are the basic steps needed to get up to speed with development.
 [Postgre SQL](https://devcenter.heroku.com/articles/heroku-postgresql#local-setup) (Heroku doesn't support sqlit3)   
 [cucumber] (https://github.com/cucumber/cucumber-rails) (cucumber testing)   
 [rspec] (https://github.com/rspec/rspec-rails) (rspec testing)    
-
+[heroku] (https://github.com/jonibatista/ballin-brain/wiki/Heroku) (setting up a heroku app)
 ### Setup Environment in Windows
 1. [RailsInstaller](http://railsinstaller.org/en)
 
