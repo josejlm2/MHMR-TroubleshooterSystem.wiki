@@ -6,5 +6,5 @@ make sure to
     rake db:test:load        
     bundle exec rspec        
 
-rake db:test:load, setups db
+rake db:test:load, setups db  
 next commands runs rspec tests
