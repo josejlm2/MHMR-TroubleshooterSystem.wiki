@@ -1,1 +1,1 @@
-Texas A&M University Software Engineering CSCE 431
+Texas A&M University CSCE 431: Software Engineering 
