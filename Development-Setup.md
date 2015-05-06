@@ -76,7 +76,7 @@ git checkout develop
 git flow init -d
 ```
 
-8. [Set up mailers](https://github.com/laserlemon/figaro) using Config Variables `gmail_username` and `gmail_password` from Heroku
+8.[Set up mailers](https://github.com/laserlemon/figaro) using Config Variables `gmail_username` and `gmail_password` from Heroku
 ```
 figaro install
 pico app/config/application.yml
