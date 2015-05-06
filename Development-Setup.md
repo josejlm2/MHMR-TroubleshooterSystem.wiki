@@ -76,7 +76,15 @@ git checkout develop
 git flow init -d
 ```
 
-8.[Create a new feature branch](https://github.com/nvie/gitflow/wiki/Command-Line-Arguments)
+8. [Set up mailers](https://github.com/laserlemon/figaro) using Config Variables `gmail_username` and `gmail_password` from Heroku
+```
+figaro install
+pico app/config/application.yml
+```
+
+Then copy the contents of the Config Variables to the file.
+
+9.[Create a new feature branch](https://github.com/nvie/gitflow/wiki/Command-Line-Arguments)
 ```
 git flow feature start[-F]<name>[<base>]
 git flow feature finish[-Fkr]
