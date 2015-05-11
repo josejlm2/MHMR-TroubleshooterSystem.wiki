@@ -15,7 +15,8 @@
 6. Locations
   * Norwood – HCS Hearne
   * Bluebonnet – HCS Brenham
-  * Butler, Brenham
+  * Butler
+  * Brenham
   * Caldwell
   * Centerville
   * LCC/BC
